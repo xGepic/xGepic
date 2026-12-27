@@ -4,7 +4,7 @@
 
 <br />
 
-I'm a Solution Consultant at **Tieto** with an engineering background: **Ing.** and **Master of Science in Software Engineering**. My toolbox is built around C#, .NET, SQL Server and Azure, with TypeScript and Vue on the front end and Ionic for mobile.
+I'm a Solution Consultant at **Tieto** with an engineering background: **Ing.** and **Master of Science in Software Engineering**. My toolbox is built around C#, .NET, SQL Server and Azure, with TypeScript and Angular on the front end and .NET MAUI for mobile.
 
 <!--
   Optional lines. Fill in and move above this comment to show them:
@@ -18,9 +18,9 @@ I'm a Solution Consultant at **Tieto** with an engineering background: **Ing.** 
 
 <div align="center">
   <img src="./assets/stack-languages.svg" width="415" alt="Languages: C#, JavaScript, TypeScript, Python" />
-  <img src="./assets/stack-frontend.svg" width="415" alt="Frontend and mobile: HTML5, CSS3, Vue.js, Ionic" />
-  <img src="./assets/stack-backend.svg" width="415" alt="Backend and data: .NET, SQL Server, MySQL" />
-  <img src="./assets/stack-tools.svg" width="415" alt="Cloud and tooling: Azure, Postman, Git" />
+  <img src="./assets/stack-frontend.svg" width="415" alt="Frontend and mobile: HTML5, SCSS, Angular, .NET MAUI" />
+  <img src="./assets/stack-backend.svg" width="415" alt="Backend and data: .NET, SQL Server, PostgreSQL, SQLite" />
+  <img src="./assets/stack-tools.svg" width="415" alt="Cloud and tooling: Azure, Docker, Playwright, Git" />
 </div>
 
 ### Get in touch
